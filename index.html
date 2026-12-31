@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little New Year Surprise for Nubaisha ❤️</title>
+<style>
+:root{--pink:#f47da7;--rose:#bd4f7a;--gold:#ffe16a;--ink:#171629;--cream:#fff7f2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 20% 10%,#50304f,#171629 55%,#090d20);color:#fff;min-height:100vh}
+button,input{font:inherit}
+button{border:0;cursor:pointer;font-weight:bold;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.screen{display:none;min-height:100vh;padding:28px 16px;align-items:center;justify-content:center;text-align:center}
+.screen.active{display:flex}
+.panel{width:min(720px,100%);padding:clamp(22px,5vw,42px);border:1px solid #ffffff30;border-radius:25px;background:#ffffff12;box-shadow:0 20px 70px #0006;backdrop-filter:blur(14px)}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#ffc5d8;font:12px Arial,sans-serif}
+h1{font-size:clamp(32px,7vw,58px);margin:12px 0;color:#ffe16a;text-shadow:0 4px 18px #ff80b455}
+p{line-height:1.7}
+.primary{background:linear-gradient(135deg,#ffe16a,#f5ad4e);color:#33233b;border-radius:999px;padding:15px 24px;box-shadow:0 8px 24px #ffcb5b35}
+.secondary{background:#ffffff1c;color:white;border:1px solid #ffffff35;border-radius:999px;padding:14px 20px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.small{font:13px Arial,sans-serif;color:#d9cddd}
+.envelope-wrap{margin:30px auto 8px;width:min(330px,85vw);height:210px;position:relative;perspective:900px}
+.envelope{position:absolute;inset:35px 0 0;background:#d86d91;border-radius:8px;box-shadow:0 16px 35px #0006;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#b94f79 50%),linear-gradient(215deg,transparent 49%,#e88baa 50%);z-index:2;clip-path:polygon(0 0,100% 0,50% 75%)}
+.flap{position:absolute;left:0;top:0;width:100%;height:130px;background:#f19ab5;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:4;filter:drop-shadow(0 3px 3px #7b3150)}
+.seal{position:absolute;z-index:5;top:90px;left:calc(50% - 23px);width:46px;height:46px;border-radius:50%;background:#a92e60;display:grid;place-items:center;font-size:24px;box-shadow:0 3px 8px #63213e}
+.envelope.open .flap{transform:rotateX(180deg)}
+.letter{max-height:58vh;overflow:auto;text-align:left;background:#fff8ef;color:#493442;padding:25px;border-radius:12px;box-shadow:0 10px 30px #0003;font-size:16px;line-height:1.75}
+.letter h2{text-align:center;color:#a63c69}
+.letter .sign{text-align:right;font-weight:bold;margin-top:25px}
+.scene{position:relative;overflow:hidden;width:100%;min-height:100vh;background:linear-gradient(#10183c 0%,#3b2861 58%,#e77a92 100%);display:flex;align-items:center;justify-content:center}
+.scene:after{content:"";position:absolute;bottom:0;left:0;right:0;height:19%;background:linear-gradient(#182b45,#101b32);clip-path:polygon(0 40%,12% 20%,24% 48%,39% 12%,55% 42%,70% 18%,84% 44%,100% 10%,100% 100%,0 100%)}
+.scene-content{position:relative;z-index:3;padding:24px;text-align:center}
+.scene h1{font-size:clamp(42px,10vw,86px);color:#fff3a4;text-shadow:0 5px 0 #b64d83,0 12px 35px #ffb7d8}
+.scene-sub{font:16px Arial,sans-serif;letter-spacing:3px;color:#ffe2ee}
+.firework{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe16a;box-shadow:0 0 0 3px #ffe16a30,0 -45px #ffe16a,0 45px #ffe16a,45px 0 #ffe16a,-45px 0 #ffe16a,32px 32px #ffe16a,-32px -32px #ffe16a,32px -32px #ffe16a,-32px 32px #ffe16a;animation:burst 2s infinite ease-out}
+.f1{top:18%;left:18%}.f2{top:25%;right:18%;animation-delay:.8s}.f3{top:48%;left:75%;animation-delay:1.3s}
+@keyframes burst{0%,100%{opacity:.25;transform:scale(.35)}50%{opacity:1;transform:scale(1.2)}}
+.balloon{position:absolute;z-index:2;bottom:17%;left:50%;transform:translateX(-50%);width:180px;height:240px;animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,0) rotate(-2deg)}50%{transform:translate(-50%,-18px) rotate(2deg)}}
+.bag{height:145px;width:155px;margin:auto;border-radius:52% 48% 48% 52%;background:radial-gradient(circle at 30% 25%,#ffd6e4,#d94d8c 55%,#762b69);border:3px solid #ffd6e4aa;box-shadow:inset -14px -8px 25px #551d55aa,0 12px 25px #0005}
+.basket{width:90px;height:43px;margin:38px auto 0;background:linear-gradient(90deg,#a96b42,#e4ad70,#87502e);border:3px solid #f1c18b;border-radius:5px;display:flex;justify-content:center;gap:7px;align-items:flex-start}
+.person{width:22px;height:35px;margin-top:-23px;border-radius:14px 14px 4px 4px;background:#332044;position:relative}
+.person:before{content:"";position:absolute;width:17px;height:17px;border-radius:50%;background:#e8b18d;top:-15px;left:2px}
+.person.girl{background:#ef8db4}.person.girl:before{background:#f3c5a7}
+.balloon-lines{position:absolute;top:135px;left:45px;width:90px;height:40px;border-left:1px solid #f8d5df;border-right:1px solid #f8d5df}
+.wish-panel{width:min(780px,100%);text-align:left;background:#171629eF;border:1px solid #ffffff30;border-radius:24px;padding:clamp(20px,4vw,34px);box-shadow:0 20px 60px #0007}
+.wish-panel h2{color:#ffe16a;margin:0 0 8px;font: bold clamp(25px,5vw,34px) Arial,sans-serif}
+.wish-panel .hint{font:14px Arial,sans-serif;color:#e8dff0;margin-bottom:20px}
+.wish-row{display:flex;align-items:center;gap:12px;margin:12px 0}
+.num{width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:#b94f7b;display:grid;place-items:center;font:bold 17px Arial}
+.wish-row input{width:100%;min-width:0;background:#25243a;border:2px solid #ffffff24;border-radius:13px;padding:15px;color:white;outline:none;font:15px Arial}
+.wish-row input:focus{border-color:#ffe16a;box-shadow:0 0 0 3px #ffe16a25}
+.wish-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.wish-actions button{border-radius:12px;padding:14px 17px}
+.download{background:#ffe16a;color:#342a20}.copy{background:#e66c91;color:white}.again{background:#454052;color:white}
+.footer-note{font:12px Arial,sans-serif;color:#bdb3ca;text-align:center;margin-top:18px}
+@media(max-width:520px){.letter{font-size:14px;padding:18px}.wish-actions button{width:100%}.balloon{bottom:13%;transform:translateX(-50%) scale(.85)}}
+</style>
+</head>
+<body>
+<section class="screen active" id="intro">
+ <div class="panel">
+  <div class="eyebrow">A little surprise for my angryyy birdddd</div>
+  <h1>Nubaisha ❤️</h1>
+  <p>There is something I want you to read before we begin a new year.</p>
+  <div class="envelope-wrap"><div class="envelope" id="envelope"><div class="flap"></div><div class="seal">♥</div></div></div>
+  <div class="actions">
+   <button class="primary" onclick="openLetter()">Click to Open Envelope 💌</button>
+   <button class="secondary" onclick="stillAngry()">I am still angry at you</button>
+  </div>
+  <p class="small" id="gentleReply"></p>
+ </div>
+</section>
+<section class="screen" id="letterScreen">
+ <div class="panel">
+  <div class="eyebrow">A letter from Aazmir</div>
+  <div class="letter">
+   <h2>To My pocket volcano, Nubaisha ❤️</h2>
+   <p><b>Before this year ends, there is something I really need to tell you.</b></p>
+   <p>I know I've hurt you a lot. I know I've disappointed you, made you cry, and made you question things that you should never have had to question. I left you when I should have stayed. I blocked you when I should have talked to you. I let my anger take control of my words, and I said things that you never deserved to hear from someone who claims to love you unconditionally. I am genuinely sorry.</p>
+   <p>I know saying sorry cannot erase those two days, undo the things I said, or magically make all the things disappear but I want you to know that I regret every moment I made you feel unwanted, unimportant or unloved.</p>
+   <p>Nubaisha har kisi sayy galati hoti hay or mujhe ehsas hay us galati ka I sometimes wish you could remember the good moments and the love I've tried to show you too wo sabb bhi tou dekhen ek hi galati kay liya sab kuch end kardena kahan ki samhjhdari hay can't we forget everything and start a newe year.</p>
+   <p> mujhe pata hay mene boht galat kiya atleast block tou nahi karna chahiye tha ,You deserved patience, but I gave you anger. You deserved reassurance, but I gave you silence. You deserved someone who would listen to you, but instead, I let my ego become bigger than our relationship.</p>
+   <p>I keep thinking about how easily I could have handled everything differently. Instead of blocking you, I could have talked to you. Instead of saying hurtful things, I could have taken a breath and understood your feelings. Instead of walking away, I could have held on to us.</p>
+   <p>But I didn't, and that's my mistake. I am not going to make excuses for it. Please forgive me when your heart is ready.</p>
+   <p><b>I don't want my ego to destroy something that means so much to me.</b></p>
+   <p>You are not someone I want to fight against You are someone I want to fight for I want us to learn, understand each other and become better together pls khatam karen can we fix everything plsss.</p>
+   <p><b>Please forgive me, Nubaisha can't a deserve a chance to be forgiven?. ❤️</b></p>
+   <p class="sign">,<br></p>
+  </div>
+  <div class="actions"><button class="primary" onclick="show('celebration')">Next ✨</button></div>
+ </div>
+</section>
+<section class="screen" id="celebration" style="padding:0">
+ <div class="scene">
+  <div class="firework f1"></div><div class="firework f2"></div><div class="firework f3"></div>
+  <div class="scene-content"><div class="eyebrow">A new chapter together</div><h1>Happy New Year<br>2027 ✨</h1><div class="scene-sub"></div><p style="color:#fff0f5">i hope we end 2027 together absay koyi larayi nahi , hogi bhiu tou usi din beth kay sort out kya jayega masla koyi esi wesi baat nahi jispay larayi ho</div>
+  <div class="balloon"><div class="bag"></div><div class="balloon-lines"></div><div class="basket"><div class="person"></div><div class="person girl"></div></div></div>
+  <div style="position:absolute;z-index:4;bottom:25px"><button class="primary" onclick="show('wishes')">Next💖</button></div>
+ </div>
+</section>
+<section class="screen" id="wishes">
+ <div class="wish-panel">
+  <h2>Your 5 New Year Wishes ✨</h2>
+  <div class="hint">Write any 5 wishes below — then download the card or copy your wishes to send to me.</div>
+  <div id="wishInputs"></div>
+  <div class="wish-actions">
+   <button class="download" onclick="downloadCard()">↓ Download Wish Card (PNG)</button>
+   <button class="copy" onclick="copyWishes()">Copy Wishes</button>
+   <button class="again" onclick="show('letterScreen')">Read Apology Letter Again</button>
+  </div>
+  <div class="footer-note">hope so things become better beyween us plsssss absayyy no larayiii ❤️</div>
+  <div class="footer-note" id="status" aria-live="polite"></div>
+ </div>
+</section>
+<script>
+const wishInputs=document.getElementById('wishInputs');
+for(let i=1;i<=5;i++){const row=document.createElement('div');row.className='wish-row';row.innerHTML=`<div class="num">${i}</div><input maxlength="120" aria-label="Wish ${i}" placeholder="Wish #${i}...">`;wishInputs.appendChild(row)}
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function openLetter(){document.getElementById('envelope').classList.add('open');setTimeout(()=>show('letterScreen'),650)}
+function stillAngry(){document.getElementById('gentleReply').textContent="acha ab choren gussa karden maaaaffff itni mehnat ki hay karden maffff plssss ❤️"}
+function getWishes(){return [...wishInputs.querySelectorAll('input')].map(i=>i.value.trim())}
+function copyWishes(){const list=getWishes();const text=list.map((w,i)=>`${i+1}. ${w||'(not filled in)'}`).join('\n');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>document.getElementById('status').textContent='Your wishes have been copied! ❤️').catch(()=>fallbackCopy(text))}else fallbackCopy(text)}
+function fallbackCopy(text){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();document.getElementById('status').textContent='Your wishes have been copied! ❤️'}
+function downloadCard(){
+ const wishes=getWishes();const c=document.createElement('canvas');c.width=1200;c.height=1500;const x=c.getContext('2d');
+ const g=x.createLinearGradient(0,0,1200,1500);g.addColorStop(0,'#211b3c');g.addColorStop(.55,'#462747');g.addColorStop(1,'#9d456c');x.fillStyle=g;x.fillRect(0,0,1200,1500);
+ for(let i=0;i<95;i++){const px=(i*173)%1200,py=(i*251)%1500;x.fillStyle=i%3?'#ffe7a8':'#ffc2d8';x.globalAlpha=.35+(i%5)*.12;x.beginPath();x.arc(px,py,(i%3)+1.5,0,Math.PI*2);x.fill()}x.globalAlpha=1;
+ x.strokeStyle='#f7d77c';x.lineWidth=5;x.strokeRect(42,42,1116,1416);x.strokeStyle='#f7d77c88';x.lineWidth=2;x.strokeRect(58,58,1084,1384);
+ x.textAlign='center';x.fillStyle='#ffe16a';x.font='bold 64px Georgia';x.fillText('My 5 New Year Wishes',600,170);
+ x.fillStyle='#ffe5ef';x.font='28px Georgia';x.fillText('A little list of hopes for 2027',600,225);
+ x.textAlign='left';
+ wishes.forEach((w,i)=>{const y=330+i*205;x.fillStyle='#ffffff17';roundRect(x,90,y,1020,155,22,true);x.fillStyle='#e66c91';x.beginPath();x.arc(145,y+77,34,0,Math.PI*2);x.fill();x.fillStyle='#fff';x.textAlign='center';x.font='bold 30px Arial';x.fillText(String(i+1),145,y+88);x.textAlign='left';x.fillStyle='#ffe16a';x.font='bold 27px Arial';x.fillText(`WISH ${i+1}`,205,y+48);x.fillStyle='#fff7f2';x.font='30px Georgia';wrapText(x,w||'A wish waiting to be written...',205,y+94,850,42)});
+ x.textAlign='center';x.fillStyle='#ffd5e5';x.font='italic 31px Georgia';x.fillText('Made with love for Aazmir & Nubaisha ♥',600,1405);
+ const a=document.createElement('a');a.download='Aazmir-and-Nubaisha-New-Year-Wishes.png';a.href=c.toDataURL('image/png');a.click();document.getElementById('status').textContent='Your PNG wish card is ready! Send it to Aazmir. ❤️';
+}
+function roundRect(ctx,x,y,w,h,r,fill){ctx.beginPath();ctx.roundRect(x,y,w,h,r);if(fill)ctx.fill()}
+function wrapText(ctx,text,x,y,maxWidth,lineHeight){const words=text.split(/\s+/);let line='';let yy=y;for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>maxWidth&&line){ctx.fillText(line,x,yy);line=word;yy+=lineHeight}else line=test}if(line)ctx.fillText(line,x,yy)}
+</script>
+</body>
+</html>
